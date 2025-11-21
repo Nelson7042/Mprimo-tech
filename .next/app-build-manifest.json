@@ -1,30 +1,203 @@
 {
   "pages": {
-    "/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/page.js"
+    "/_not-found/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/app/_not-found/page-099844e817d71128.js"
     ],
     "/layout": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/css/app/layout.css",
-      "static/chunks/app/layout.js"
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/css/bb187d43773bdcc2.css",
+      "static/chunks/app/layout-0a0f50b9a1031be5.js"
     ],
-    "/services/managed-it/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/services/managed-it/page.js"
+    "/case-studies/[slug]/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/case-studies/[slug]/page-3ae1116202637c70.js"
     ],
     "/about/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/about/page.js"
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/about/page-2749f7f1331a3cc0.js"
+    ],
+    "/contact/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/contact/page-c053eb701f2e6e73.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/page-131ff66c2d2fb4f9.js"
+    ],
+    "/faq/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/faq/page-b57632519064749f.js"
+    ],
+    "/resources/blog/[slug]/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/resources/blog/[slug]/page-fa402ee3c36a93bb.js"
     ],
     "/resources/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/resources/page.js"
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/resources/page-dad50312041b36b9.js"
+    ],
+    "/sectors/financial-services/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/sectors/financial-services/page-149221aacf681a12.js"
+    ],
+    "/sectors/education/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/sectors/education/page-72361b2e7dcd579f.js"
+    ],
+    "/sectors/government/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/sectors/government/page-9b4eaf637835069b.js"
+    ],
+    "/sectors/healthcare/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/sectors/healthcare/page-20fb237a8952c22f.js"
+    ],
+    "/sectors/manufacturing/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/sectors/manufacturing/page-10d984673f395a5b.js"
+    ],
+    "/sectors/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/sectors/page-5705e64f56c1c76d.js"
+    ],
+    "/sectors/retail/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/sectors/retail/page-9f8e83a3267f76cf.js"
+    ],
+    "/services/backup/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/backup/page-b53cd5a0d939e997.js"
+    ],
+    "/services/b2b-contracts/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/b2b-contracts/page-ab04a25f69dba482.js"
+    ],
+    "/services/cloud/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/cloud/page-3f4e1252467df64d.js"
+    ],
+    "/services/consultancy/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/consultancy/page-41bf63ed6b2c00bd.js"
+    ],
+    "/services/cybersecurity/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/cybersecurity/page-8dbb8783bd2e23cb.js"
+    ],
+    "/services/digital-workplace/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/digital-workplace/page-36e64d013d790f0a.js"
+    ],
+    "/services/managed-it/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/managed-it/page-a695d63cc747b1a0.js"
+    ],
+    "/services/network/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/network/page-674c2a2cea6836e3.js"
+    ],
+    "/services/professional/page": [
+      "static/chunks/webpack-8db40c0f0ce1f953.js",
+      "static/chunks/fd9d1056-dfa34eaaabc6664f.js",
+      "static/chunks/117-9bb0df47dd23648d.js",
+      "static/chunks/main-app-38c1199b51de0d2f.js",
+      "static/chunks/999-a50eec5b1cb07690.js",
+      "static/chunks/app/services/professional/page-d73f1bd21f38bba2.js"
     ]
   }
 }
