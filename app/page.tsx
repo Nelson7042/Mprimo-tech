@@ -236,7 +236,6 @@ export default function Home() {
         {/* B2B IT Contracts Highlight */}
         <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-r from-primary to-primary/80 text-white">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 text-center">
-            <Award className="h-12 w-12 sm:h-14 sm:w-14 lg:h-16 lg:w-16 mx-auto mb-4 sm:mb-6 opacity-90" />
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Enterprise B2B IT Contracts</h2>
             <p className="text-sm sm:text-base lg:text-lg opacity-90 max-w-2xl mx-auto mb-6 sm:mb-8 px-2">
               Formal IT service agreements with guaranteed SLAs, compliance standards, and dedicated account management
