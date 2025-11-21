@@ -7,10 +7,10 @@ import { Shield, Cloud, Users, Lock, Zap, TrendingUp, Award, CheckCircle } from 
 
 export default function Home() {
   const stats = [
-    { label: "Years in Business", value: "15+" },
-    { label: "Enterprise Clients", value: "500+" },
-    { label: "Infrastructure Deployments", value: "1000+" },
-    { label: "Team Professionals", value: "250+" },
+    // { label: "Years in Business", value: "15+" },
+    { label: "Enterprise Clients", value: "10+" },
+    { label: "Infrastructure Deployments", value: "10+" },
+    { label: "Team Professionals", value: "20+" },
   ]
 
   const services = [

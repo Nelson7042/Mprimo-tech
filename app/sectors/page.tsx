@@ -11,7 +11,7 @@ export default function SectorsPage() {
       slug: "financial-services",
       description:
         "Specialized IT solutions for banks, insurance, and fintech companies with regulatory compliance and security focus.",
-      icon: "🏦",
+      icon: "",
       challenges: ["Regulatory Compliance", "Data Security", "High Availability"],
     },
     {
@@ -19,7 +19,7 @@ export default function SectorsPage() {
       slug: "healthcare",
       description:
         "HIPAA-compliant IT infrastructure for hospitals, clinics, and healthcare providers ensuring data privacy.",
-      icon: "🏥",
+      icon: "",
       challenges: ["Patient Data Protection", "System Uptime", "HIPAA Compliance"],
     },
     {
@@ -27,28 +27,28 @@ export default function SectorsPage() {
       slug: "manufacturing",
       description:
         "Production support and industrial IT solutions for manufacturing facilities and supply chain optimization.",
-      icon: "🏭",
+      icon: "",
       challenges: ["Production Uptime", "Supply Chain Integration", "IoT Systems"],
     },
     {
       name: "Retail",
       slug: "retail",
       description: "Point-of-sale systems, customer analytics, and omnichannel IT solutions for retail businesses.",
-      icon: "🛍️",
+      icon: "",
       challenges: ["POS Reliability", "Customer Data", "Inventory Management"],
     },
     {
       name: "Education",
       slug: "education",
       description: "Learning management systems, student data protection, and campus-wide IT infrastructure.",
-      icon: "🎓",
+      icon: "",
       challenges: ["Learning Continuity", "Data Protection", "System Scalability"],
     },
     {
       name: "Government",
       slug: "government",
       description: "Government-grade security and compliance for public sector organizations and agencies.",
-      icon: "🏛️",
+      icon: "",
       challenges: ["Security Standards", "Compliance Requirements", "Data Sovereignty"],
     },
   ]
