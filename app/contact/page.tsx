@@ -45,61 +45,61 @@ export default function ContactPage() {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-primary to-primary/80 text-white">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h1 className="text-5xl sm:text-6xl font-bold mb-6">Get In Touch</h1>
-            <p className="text-xl opacity-90 max-w-3xl">
+        <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-primary to-primary/80 text-white">
+          <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6">Get In Touch</h1>
+            <p className="text-base sm:text-lg lg:text-xl opacity-90 max-w-3xl px-2">
               We're here to help. Contact our team to discuss your IT needs and how we can support your business.
             </p>
           </div>
         </section>
 
         {/* Contact Options */}
-        <section className="py-16 bg-background">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-              <div className="p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
-                <Mail className="h-8 w-8 text-primary mx-auto mb-4" />
-                <h3 className="font-bold text-foreground mb-2">Email</h3>
-                <a href="mailto:info@mprimotech.com" className="text-primary hover:underline">
+        <section className="py-8 sm:py-12 lg:py-16 bg-background">
+          <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-8 sm:mb-10 lg:mb-12">
+              <div className="p-4 sm:p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
+                <Mail className="h-6 w-6 sm:h-8 sm:w-8 text-primary mx-auto mb-3 sm:mb-4" />
+                <h3 className="text-sm sm:text-base font-bold text-foreground mb-2">Email</h3>
+                <a href="mailto:info@mprimotech.com" className="text-xs sm:text-sm text-primary hover:underline">
                   info@mprimotech.com
                 </a>
               </div>
-              <div className="p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
-                <Phone className="h-8 w-8 text-primary mx-auto mb-4" />
-                <h3 className="font-bold text-foreground mb-2">Phone</h3>
-                <a href="tel:+12345678900" className="text-primary hover:underline">
+              <div className="p-4 sm:p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
+                <Phone className="h-6 w-6 sm:h-8 sm:w-8 text-primary mx-auto mb-3 sm:mb-4" />
+                <h3 className="text-sm sm:text-base font-bold text-foreground mb-2">Phone</h3>
+                <a href="tel:+12345678900" className="text-xs sm:text-sm text-primary hover:underline">
                   +1 (234) 567-8900
                 </a>
               </div>
-              <div className="p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
-                <MapPin className="h-8 w-8 text-primary mx-auto mb-4" />
-                <h3 className="font-bold text-foreground mb-2">Office</h3>
-                <p className="text-sm text-muted-foreground">123 Tech Street, Silicon Valley, CA 94025</p>
+              <div className="p-4 sm:p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
+                <MapPin className="h-6 w-6 sm:h-8 sm:w-8 text-primary mx-auto mb-3 sm:mb-4" />
+                <h3 className="text-sm sm:text-base font-bold text-foreground mb-2">Office</h3>
+                <p className="text-xs sm:text-sm text-muted-foreground">123 Tech Street, Silicon Valley, CA 94025</p>
               </div>
-              <div className="p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
-                <Clock className="h-8 w-8 text-primary mx-auto mb-4" />
-                <h3 className="font-bold text-foreground mb-2">Hours</h3>
-                <p className="text-sm text-muted-foreground">Mon-Fri: 8am - 6pm PT</p>
+              <div className="p-4 sm:p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">
+                <Clock className="h-6 w-6 sm:h-8 sm:w-8 text-primary mx-auto mb-3 sm:mb-4" />
+                <h3 className="text-sm sm:text-base font-bold text-foreground mb-2">Hours</h3>
+                <p className="text-xs sm:text-sm text-muted-foreground">Mon-Fri: 8am - 6pm PT</p>
               </div>
             </div>
           </div>
         </section>
 
         {/* Contact Form */}
-        <section className="py-16 bg-white">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <div className="mb-8">
-              <h2 className="text-3xl font-bold text-foreground mb-4">Send us a Message</h2>
-              <p className="text-muted-foreground">
+        <section className="py-8 sm:py-12 lg:py-16 bg-white">
+          <div className="mx-auto max-w-4xl px-3 sm:px-6 lg:px-8">
+            <div className="mb-6 sm:mb-8">
+              <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3 sm:mb-4">Send us a Message</h2>
+              <p className="text-sm sm:text-base text-muted-foreground">
                 Fill out the form below and our team will get back to you within 24 hours.
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-6">
+            <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
+              <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-foreground mb-2">
+                  <label htmlFor="name" className="block text-xs sm:text-sm font-medium text-foreground mb-1 sm:mb-2">
                     Full Name *
                   </label>
                   <input
@@ -109,12 +109,12 @@ export default function ContactPage() {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:border-primary bg-white"
+                    className="w-full px-3 py-2 sm:px-4 border border-border rounded-lg focus:outline-none focus:border-primary bg-white text-sm sm:text-base"
                     placeholder="John Doe"
                   />
                 </div>
                 <div>
-                  <label htmlFor="company" className="block text-sm font-medium text-foreground mb-2">
+                  <label htmlFor="company" className="block text-xs sm:text-sm font-medium text-foreground mb-1 sm:mb-2">
                     Company *
                   </label>
                   <input
@@ -124,15 +124,15 @@ export default function ContactPage() {
                     value={formData.company}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:border-primary bg-white"
+                    className="w-full px-3 py-2 sm:px-4 border border-border rounded-lg focus:outline-none focus:border-primary bg-white text-sm sm:text-base"
                     placeholder="Your Company"
                   />
                 </div>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-foreground mb-2">
+                  <label htmlFor="email" className="block text-xs sm:text-sm font-medium text-foreground mb-1 sm:mb-2">
                     Email *
                   </label>
                   <input
@@ -142,12 +142,12 @@ export default function ContactPage() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:border-primary bg-white"
+                    className="w-full px-3 py-2 sm:px-4 border border-border rounded-lg focus:outline-none focus:border-primary bg-white text-sm sm:text-base"
                     placeholder="john@company.com"
                   />
                 </div>
                 <div>
-                  <label htmlFor="phone" className="block text-sm font-medium text-foreground mb-2">
+                  <label htmlFor="phone" className="block text-xs sm:text-sm font-medium text-foreground mb-1 sm:mb-2">
                     Phone
                   </label>
                   <input
@@ -156,14 +156,14 @@ export default function ContactPage() {
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:border-primary bg-white"
+                    className="w-full px-3 py-2 sm:px-4 border border-border rounded-lg focus:outline-none focus:border-primary bg-white text-sm sm:text-base"
                     placeholder="+1 (555) 000-0000"
                   />
                 </div>
               </div>
 
               <div>
-                <label htmlFor="service" className="block text-sm font-medium text-foreground mb-2">
+                <label htmlFor="service" className="block text-xs sm:text-sm font-medium text-foreground mb-1 sm:mb-2">
                   Service of Interest
                 </label>
                 <select
@@ -171,7 +171,7 @@ export default function ContactPage() {
                   name="service"
                   value={formData.service}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:border-primary bg-white"
+                  className="w-full px-3 py-2 sm:px-4 border border-border rounded-lg focus:outline-none focus:border-primary bg-white text-sm sm:text-base"
                 >
                   <option value="">Select a service...</option>
                   <option value="managed-it">Managed IT Services</option>
@@ -187,7 +187,7 @@ export default function ContactPage() {
               </div>
 
               <div>
-                <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
+                <label htmlFor="message" className="block text-xs sm:text-sm font-medium text-foreground mb-1 sm:mb-2">
                   Message *
                 </label>
                 <textarea
@@ -197,7 +197,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   required
                   rows={6}
-                  className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:border-primary bg-white"
+                  className="w-full px-3 py-2 sm:px-4 border border-border rounded-lg focus:outline-none focus:border-primary bg-white text-sm sm:text-base"
                   placeholder="Tell us about your IT challenges and goals..."
                 />
               </div>
@@ -211,12 +211,12 @@ export default function ContactPage() {
                   onChange={handleChange}
                   className="w-4 h-4 border border-border rounded cursor-pointer"
                 />
-                <label htmlFor="b2bContract" className="text-sm text-muted-foreground cursor-pointer">
+                <label htmlFor="b2bContract" className="text-xs sm:text-sm text-muted-foreground cursor-pointer">
                   I'm interested in learning about B2B IT Contracts
                 </label>
               </div>
 
-              <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary/90 text-white">
+              <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary/90 text-white text-sm sm:text-base">
                 Send Message
               </Button>
             </form>
