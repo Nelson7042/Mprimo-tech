@@ -1,9 +1,18 @@
-import Header from "@/components/header"
-import Footer from "@/components/footer"
-import ServiceCard from "@/components/service-card"
-import { Button } from "@/components/ui/button"
-import Link from "next/link"
-import { Shield, Cloud, Users, Lock, Zap, TrendingUp, Award, CheckCircle } from "lucide-react"
+import Header from "@/components/header";
+import Footer from "@/components/footer";
+import ServiceCard from "@/components/service-card";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import {
+  Shield,
+  Cloud,
+  Users,
+  Lock,
+  Zap,
+  TrendingUp,
+  Award,
+  CheckCircle,
+} from "lucide-react";
 
 export default function Home() {
   const stats = [
@@ -11,48 +20,61 @@ export default function Home() {
     { label: "Enterprise Clients", value: "10+" },
     { label: "Infrastructure Deployments", value: "10+" },
     { label: "Team Professionals", value: "20+" },
-  ]
+  ];
 
   const services = [
     {
       title: "Managed IT Services",
-      description: "Proactive monitoring, maintenance, and support for your entire IT infrastructure.",
+      description:
+        "Proactive monitoring, maintenance, and support for your entire IT infrastructure.",
       icon: <Zap className="h-6 w-6" />,
       href: "/services/managed-it",
     },
     {
       title: "Cybersecurity",
-      description: "Advanced threat detection and comprehensive security solutions to protect your data.",
+      description:
+        "Advanced threat detection and comprehensive security solutions to protect your data.",
       icon: <Shield className="h-6 w-6" />,
       href: "/services/cybersecurity",
     },
     {
       title: "Cloud & Infrastructure",
-      description: "Scalable cloud solutions and infrastructure management for modern enterprises.",
+      description:
+        "Scalable cloud solutions and infrastructure management for modern enterprises.",
       icon: <Cloud className="h-6 w-6" />,
       href: "/services/cloud",
     },
     {
       title: "Digital Workplace",
-      description: "Enable remote and hybrid work with secure, collaborative digital environments.",
+      description:
+        "Enable remote and hybrid work with secure, collaborative digital environments.",
       icon: <Users className="h-6 w-6" />,
       href: "/services/digital-workplace",
     },
     {
       title: "Network & Connectivity",
-      description: "Reliable and high-performance networking solutions for seamless connectivity.",
+      description:
+        "Reliable and high-performance networking solutions for seamless connectivity.",
       icon: <TrendingUp className="h-6 w-6" />,
       href: "/services/network",
     },
     {
       title: "Backup & Continuity",
-      description: "Ensure business continuity with robust backup and disaster recovery solutions.",
+      description:
+        "Ensure business continuity with robust backup and disaster recovery solutions.",
       icon: <Lock className="h-6 w-6" />,
       href: "/services/backup",
     },
-  ]
+  ];
 
-  const sectors = ["Financial Services", "Healthcare", "Manufacturing", "Retail", "Education", "Government"]
+  const sectors = [
+    "Financial Services",
+    "Healthcare",
+    "Manufacturing",
+    "Retail",
+    "Education",
+    "Government",
+  ];
 
   const testimonials = [
     {
@@ -73,7 +95,7 @@ export default function Home() {
       text: "Best IT partner we've worked with. Always available and truly understands our business needs.",
       avatar: "",
     },
-  ]
+  ];
 
   return (
     <>
@@ -81,7 +103,11 @@ export default function Home() {
       <main>
         {/* Hero Section */}
         <section className="relative py-12 sm:py-20 lg:py-32 bg-gradient-to-br from-white via-blue-50 to-white">
-             <img src="./assets/bg-1.jpg" alt=""  className="w-full object-cover absolute top-0 left-0 right-0 opacity-40 h-full z-0 "/>
+          <img
+            src="./assets/bg-1.jpg"
+            alt=""
+            className="w-full object-cover absolute top-0 left-0 right-0 opacity-40 h-full z-0 "
+          />
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 z-10 relative">
             <div className="text-center">
               <div className="mb-4 sm:mb-6 inline-block px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-primary/5 text-primary text-xs sm:text-sm font-semibold">
@@ -91,11 +117,16 @@ export default function Home() {
                 Transform Your IT Infrastructure
               </h1>
               <p className="text-base sm:text-lg lg:text-xl text-muted-foreground mb-6 sm:mb-8 text-balance max-w-2xl mx-auto px-2">
-                Trusted by 500+ enterprises for managed IT services, cybersecurity, cloud solutions, and B2B IT
-                contracts. We empower your business with technology.
+                Trusted by 20+ enterprises for managed IT services,
+                cybersecurity, cloud solutions, and B2B IT contracts. We empower
+                your business with technology.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white">
+                <Button
+                  asChild
+                  size="lg"
+                  className="bg-primary hover:bg-primary/90 text-white"
+                >
                   <Link href="/contact">Book Enterprise Consultation</Link>
                 </Button>
                 <Button
@@ -111,7 +142,11 @@ export default function Home() {
 
             {/* Hero Image Placeholder */}
             <div className="mt-8 sm:mt-12 lg:mt-16 rounded-lg overflow-hidden shadow-lg bg-secondary h-48 sm:h-64 lg:h-80 flex items-center justify-center">
-             <img src="./assets/enterprise.jpg" alt="" className="w-full h-full object-cover"/>
+              <img
+                src="./assets/enterprise.jpg"
+                alt=""
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </section>
@@ -122,7 +157,9 @@ export default function Home() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
               {stats.map((stat) => (
                 <div key={stat.label} className="text-center">
-                  <div className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-1 sm:mb-2">{stat.value}</div>
+                  <div className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-1 sm:mb-2">
+                    {stat.value}
+                  </div>
                   <p className="text-xs sm:text-sm opacity-90">{stat.label}</p>
                 </div>
               ))}
@@ -134,9 +171,12 @@ export default function Home() {
         <section className="py-12 sm:py-16 lg:py-20 bg-background">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
             <div className="text-center mb-8 sm:mb-10 lg:mb-12">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">Core IT Services</h2>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">
+                Core IT Services
+              </h2>
               <p className="text-sm sm:text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
-                Comprehensive solutions tailored to meet the demands of modern enterprises.
+                Comprehensive solutions tailored to meet the demands of modern
+                enterprises.
               </p>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -153,7 +193,7 @@ export default function Home() {
             <div className="absolute top-0 right-0 w-48 h-48 sm:w-72 sm:h-72 lg:w-96 lg:h-96 bg-primary/10 rounded-full filter blur-3xl"></div>
             <div className="absolute bottom-0 left-0 w-48 h-48 sm:w-72 sm:h-72 lg:w-96 lg:h-96 bg-primary/20 rounded-full filter blur-3xl"></div>
           </div>
-          
+
           <div className="relative mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
             <div className="text-center mb-8 sm:mb-12 lg:mb-16">
               <div className="inline-block mb-3 sm:mb-4">
@@ -161,12 +201,15 @@ export default function Home() {
                   Our Services
                 </span>
               </div>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4 text-center">Complete Service Portfolio</h2>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4 text-center">
+                Complete Service Portfolio
+              </h2>
               <p className="text-sm sm:text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto mb-8 sm:mb-10 lg:mb-12 px-2">
-                From infrastructure management to B2B enterprise contracts, we deliver comprehensive IT solutions.
+                From infrastructure management to B2B enterprise contracts, we
+                deliver comprehensive IT solutions.
               </p>
             </div>
-            
+
             {/* Marquee Container */}
             <div className="relative">
               {/* First Row - Scroll Right */}
@@ -186,10 +229,12 @@ export default function Home() {
                           className="group relative flex items-center gap-2 sm:gap-4 px-3 py-2 sm:px-4 sm:py-3 lg:px-6 lg:py-4 rounded-xl bg-white/80 backdrop-blur-sm border border-slate-200 hover:border-primary hover:shadow-xl transition-all duration-300 hover:-translate-y-1 mx-2 sm:mx-3 min-w-[280px] sm:min-w-[320px] lg:min-w-[350px]"
                         >
                           <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-primary/10 to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                          
+
                           <div className="relative z-10 flex items-center gap-2 sm:gap-4 w-full">
                             <div className="flex-grow">
-                              <span className="text-foreground font-semibold text-sm sm:text-base">{service.name}</span>
+                              <span className="text-foreground font-semibold text-sm sm:text-base">
+                                {service.name}
+                              </span>
                             </div>
                             <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-green-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                           </div>
@@ -199,7 +244,7 @@ export default function Home() {
                   ))}
                 </div>
               </div>
-              
+
               {/* Second Row - Scroll Left */}
               <div className="overflow-hidden">
                 <div className="flex animate-marquee-left">
@@ -216,10 +261,12 @@ export default function Home() {
                           className="group relative flex items-center gap-2 sm:gap-4 px-3 py-2 sm:px-4 sm:py-3 lg:px-6 lg:py-4 rounded-xl bg-white/80 backdrop-blur-sm border border-slate-200 hover:border-primary hover:shadow-xl transition-all duration-300 hover:-translate-y-1 mx-2 sm:mx-3 min-w-[280px] sm:min-w-[320px] lg:min-w-[350px]"
                         >
                           <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-primary/10 to-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                          
+
                           <div className="relative z-10 flex items-center gap-2 sm:gap-4 w-full">
                             <div className="flex-grow">
-                              <span className="text-foreground font-semibold text-sm sm:text-base">{service.name}</span>
+                              <span className="text-foreground font-semibold text-sm sm:text-base">
+                                {service.name}
+                              </span>
                             </div>
                             <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-green-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                           </div>
@@ -236,14 +283,22 @@ export default function Home() {
         {/* B2B IT Contracts Highlight */}
         <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-r from-primary to-primary/80 text-white">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Enterprise B2B IT Contracts</h2>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">
+              Enterprise B2B IT Contracts
+            </h2>
             <p className="text-sm sm:text-base lg:text-lg opacity-90 max-w-2xl mx-auto mb-6 sm:mb-8 px-2">
-              Formal IT service agreements with guaranteed SLAs, compliance standards, and dedicated account management
-              for your enterprise.
+              Formal IT service agreements with guaranteed SLAs, compliance
+              standards, and dedicated account management for your enterprise.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-              <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
-                <Link href="/services/b2b-contracts">View Contract Options</Link>
+              <Button
+                asChild
+                size="lg"
+                className="bg-white text-primary hover:bg-white/90"
+              >
+                <Link href="/services/b2b-contracts">
+                  View Contract Options
+                </Link>
               </Button>
               <Button
                 asChild
@@ -260,10 +315,15 @@ export default function Home() {
         {/* Industries Section */}
         <section className="py-12 sm:py-16 lg:py-20 bg-background">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 sm:mb-10 lg:mb-12 text-center">Industries We Serve</h2>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 sm:mb-10 lg:mb-12 text-center">
+              Industries We Serve
+            </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
               {sectors.map((sector, index) => (
-                <Link key={index} href={`/sectors/${sector.toLowerCase().replace(/ /g, "-")}`}>
+                <Link
+                  key={index}
+                  href={`/sectors/${sector.toLowerCase().replace(/ /g, "-")}`}
+                >
                   <div className="p-4 sm:p-6 lg:p-8 rounded-lg border border-border bg-white text-center hover:shadow-lg hover:border-primary transition cursor-pointer group">
                     <h3 className="text-base sm:text-lg font-semibold text-foreground group-hover:text-primary transition">
                       {sector}
@@ -278,19 +338,29 @@ export default function Home() {
         {/* Testimonials Section */}
         <section className="py-12 sm:py-16 lg:py-20 bg-white">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 sm:mb-10 lg:mb-12 text-center">What Our Clients Say</h2>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 sm:mb-10 lg:mb-12 text-center">
+              What Our Clients Say
+            </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
               {testimonials.map((testimonial, index) => (
                 <div
                   key={index}
                   className="p-4 sm:p-6 lg:p-8 rounded-lg border border-border bg-secondary/50 hover:shadow-md transition"
                 >
-                  <p className="text-sm sm:text-base text-foreground mb-4 sm:mb-6 italic">"{testimonial.text}"</p>
+                  <p className="text-sm sm:text-base text-foreground mb-4 sm:mb-6 italic">
+                    "{testimonial.text}"
+                  </p>
                   <div className="flex items-center gap-3">
-                    <div className="text-2xl sm:text-3xl">{testimonial.avatar}</div>
+                    <div className="text-2xl sm:text-3xl">
+                      {testimonial.avatar}
+                    </div>
                     <div>
-                      <p className="text-sm sm:text-base font-semibold text-foreground">{testimonial.name}</p>
-                      <p className="text-xs sm:text-sm text-muted-foreground">{testimonial.company}</p>
+                      <p className="text-sm sm:text-base font-semibold text-foreground">
+                        {testimonial.name}
+                      </p>
+                      <p className="text-xs sm:text-sm text-muted-foreground">
+                        {testimonial.company}
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -302,12 +372,18 @@ export default function Home() {
         {/* Final CTA */}
         <section className="py-12 sm:py-16 lg:py-20 bg-primary text-white">
           <div className="mx-auto max-w-3xl px-3 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">Ready to Transform Your IT?</h2>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">
+              Ready to Transform Your IT?
+            </h2>
             <p className="text-sm sm:text-base lg:text-lg opacity-90 mb-6 sm:mb-8 px-2">
-              Let's discuss how MPrimo Tech can help you achieve your business goals through better IT infrastructure
-              and services.
+              Let's discuss how MPrimo Tech can help you achieve your business
+              goals through better IT infrastructure and services.
             </p>
-            <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
+            <Button
+              asChild
+              size="lg"
+              className="bg-white text-primary hover:bg-white/90"
+            >
               <Link href="/contact">Schedule Your Free Consultation</Link>
             </Button>
           </div>
@@ -315,5 +391,5 @@ export default function Home() {
       </main>
       <Footer />
     </>
-  )
+  );
 }
