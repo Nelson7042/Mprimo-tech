@@ -339,7 +339,7 @@ export default function Home() {
         </section>
 
         {/* Testimonials Section */}
-        <section className="py-12 sm:py-16 lg:py-20 bg-white">
+        {/* <section className="py-12 sm:py-16 lg:py-20 bg-white">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-8 sm:mb-10 lg:mb-12 text-center">
               What Our Clients Say
@@ -370,7 +370,7 @@ export default function Home() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* Final CTA */}
         <section className="py-12 sm:py-16 lg:py-20 bg-primary text-white">
