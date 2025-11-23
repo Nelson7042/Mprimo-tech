@@ -1,8 +1,7 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
   "/contact/page": "app/contact/page.js",
-  "/services/backup/page": "app/services/backup/page.js",
-  "/sectors/page": "app/sectors/page.js",
   "/services/managed-it/page": "app/services/managed-it/page.js",
+  "/sectors/page": "app/sectors/page.js",
+  "/services/backup/page": "app/services/backup/page.js",
   "/about/page": "app/about/page.js"
 }

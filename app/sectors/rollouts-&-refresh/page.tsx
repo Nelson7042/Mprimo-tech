@@ -5,7 +5,7 @@ export default function RolloutsRefreshPage() {
   return (
     <SectorTemplate
       sectorName="Rollouts & Refresh"
-      icon="🔄"
+      icon=""
       overview="Strategic technology rollouts and infrastructure refresh services to modernize your IT environment with minimal business disruption."
       challenges={[
         "Managing large-scale technology deployments across multiple sites",

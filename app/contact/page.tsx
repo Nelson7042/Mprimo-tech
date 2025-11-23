@@ -6,6 +6,17 @@ import Footer from "@/components/footer";
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, Clock } from "lucide-react";
 import emailjs from "@emailjs/browser";
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Contact Us - Get Enterprise IT Support",
+  description: "Contact MPrimo Tech for enterprise IT services, managed IT support, cybersecurity solutions, and technology consulting. Get your free consultation today.",
+  keywords: ["contact IT support", "enterprise IT consultation", "managed IT services contact", "cybersecurity consultation", "IT support phone number"],
+  openGraph: {
+    title: "Contact MPrimo Tech - Enterprise IT Services",
+    description: "Get in touch with our IT experts for comprehensive enterprise technology solutions and support.",
+  },
+};
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({

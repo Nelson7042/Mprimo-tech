@@ -5,7 +5,7 @@ export default function HandsEyesServicesPage() {
   return (
     <SectorTemplate
       sectorName="Hands & Eyes Services"
-      icon="👁️"
+      icon=""
       overview="On-site technical support and remote monitoring services providing physical presence and visual verification for critical IT operations."
       challenges={[
         "Need for physical presence at remote locations without full-time IT staff",

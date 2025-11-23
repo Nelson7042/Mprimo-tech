@@ -5,7 +5,7 @@ export default function RemoteDesktopSupportPage() {
   return (
     <SectorTemplate
       sectorName="Remote & Desktop Support"
-      icon="🖥️"
+      icon=""
       overview="Comprehensive remote and on-site desktop support services ensuring your workforce stays productive with minimal downtime."
       challenges={[
         "Managing distributed workforce across multiple locations",
