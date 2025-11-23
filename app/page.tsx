@@ -74,6 +74,9 @@ export default function Home() {
     "Retail",
     "Education",
     "Government",
+    "Remote & Desktop Support",
+    "Rollouts & Refresh",
+    "Hands & Eyes Services",
   ];
 
   const testimonials = [

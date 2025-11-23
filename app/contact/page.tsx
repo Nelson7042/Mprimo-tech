@@ -110,10 +110,10 @@ export default function ContactPage() {
                   Phone
                 </h3>
                 <a
-                  href="tel:+12345678900"
+                  href="tel:++443302237450"
                   className="text-xs sm:text-sm text-primary hover:underline"
                 >
-                  +1 (234) 567-8900
+                  +44 (330) 223-7450
                 </a>
               </div>
               <div className="p-4 sm:p-6 rounded-lg bg-white border border-border text-center hover:shadow-lg transition">

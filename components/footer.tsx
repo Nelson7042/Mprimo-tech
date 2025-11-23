@@ -78,14 +78,14 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
-                <a href="tel:+1234567890" className="opacity-90 hover:opacity-100">
-                  +1 (234) 567-890
+                <a href="tel:++443302237450" className="opacity-90 hover:opacity-100">
+                 +44 (330) 223-7450
                 </a>
               </li>
-              <li className="flex items-start gap-2">
+              {/* <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
                 <span className="opacity-90">123 Tech Street, Silicon Valley, CA 94025</span>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>
