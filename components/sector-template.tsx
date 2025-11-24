@@ -56,7 +56,7 @@ export default function SectorTemplate({
               <span>{sectorName}</span>
             </div>
             <div className="flex items-center gap-4 mb-4">
-              <span className="text-5xl">{icon}</span>
+              {/* <span className="text-5xl">{icon}</span> */}
               <h1 className="text-3xl md::text-5xl font-bold">{sectorName}</h1>
             </div>
             <p className="text-lg md:text-xl opacity-90 max-w-2xl">{overview}</p>

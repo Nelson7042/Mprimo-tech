@@ -5,7 +5,7 @@ export default function ManufacturingPage() {
   return (
     <SectorTemplate
       sectorName="Manufacturing"
-      icon="🏭"
+      icon=""
       overview="Production support and industrial IT solutions for manufacturing facilities and supply chain optimization"
       challenges={[
         "Zero downtime requirement for production lines",
