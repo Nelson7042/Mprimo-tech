@@ -141,7 +141,7 @@ export default function SectorTemplate({
         </section>
 
         {/* Testimonial */}
-        <section className="py-16 bg-primary text-white">
+        {/* <section className="py-16 bg-primary text-white">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <div className="bg-white/10 backdrop-blur-sm p-8 rounded-lg border border-white/20">
               <p className="text-base md:text-xl mb-6 italic">"{testimonial.text}"</p>
@@ -151,7 +151,7 @@ export default function SectorTemplate({
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* CTA */}
         <section className="py-16 bg-background">
