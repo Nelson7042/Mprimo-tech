@@ -57,7 +57,7 @@ export default function SectorTemplate({
             </div>
             <div className="flex items-center gap-4 mb-4">
               {/* <span className="text-5xl">{icon}</span> */}
-              <h1 className="text-3xl md::text-5xl font-bold">{sectorName}</h1>
+              <h1 className="text-2xl md::text-5xl font-bold">{sectorName}</h1>
             </div>
             <p className="text-lg md:text-xl opacity-90 max-w-2xl">{overview}</p>
           </div>
@@ -66,7 +66,7 @@ export default function SectorTemplate({
         {/* Overview Section */}
         <section className="py-16 bg-white">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-xl md:text-3xl font-bold text-foreground mb-6">Industry Context</h2>
+            <h2 className="text-lg md:text-3xl font-bold text-foreground mb-6">Industry Context</h2>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
               Organizations in the {sectorName.toLowerCase()} industry face unique IT challenges. Regulatory
               requirements, operational demands, and competitive pressures create complex IT environments. MPrimo Tech
@@ -79,7 +79,7 @@ export default function SectorTemplate({
         {/* Key Challenges */}
         <section className="py-16 bg-background">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-xl md:text-3xl font-bold text-foreground mb-8">Industry Challenges</h2>
+            <h2 className="text-lg md:text-3xl font-bold text-foreground mb-8">Industry Challenges</h2>
             <div className="space-y-4">
               {challenges.map((challenge, index) => (
                 <div
@@ -117,7 +117,7 @@ export default function SectorTemplate({
         {/* Related Services */}
         <section className="py-16 bg-background">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-foreground mb-12 text-center">Recommended Services</h2>
+            <h2 className="text-xl md:text-3xl font-bold text-foreground mb-12 text-center">Recommended Services</h2>
             <div className="grid md:grid-cols-3 gap-6">
               {relatedServices.map((service) => (
                 <ServiceCard key={service.href} {...service} />
@@ -129,7 +129,7 @@ export default function SectorTemplate({
         {/* Case Study */}
         <section className="py-16 bg-white">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-xl md:text-3xl font-bold text-foreground mb-6">Case Study</h2>
+            <h2 className="text-lg md:text-3xl font-bold text-foreground mb-6">Case Study</h2>
             <div className="p-4 md:p-7 rounded-lg border border-border bg-secondary/30">
               <h3 className="text-lg md:text-2xl font-bold text-foreground mb-4">{caseStudyTitle}</h3>
               <p className="text-sm md:text-base text-muted-foreground leading-relaxed mb-6">{caseStudyDescription}</p>
@@ -156,7 +156,7 @@ export default function SectorTemplate({
         {/* CTA */}
         <section className="py-16 bg-background">
           <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-xl md:text-3xl font-bold text-foreground mb-4">Ready to Transform IT for {sectorName}?</h2>
+            <h2 className="text-lg md:text-3xl font-bold text-foreground mb-4">Ready to Transform IT for {sectorName}?</h2>
             <p className="text-base md:text-lg text-muted-foreground mb-8">
               Let's discuss how MPrimo Tech can address your industry-specific IT challenges.
             </p>

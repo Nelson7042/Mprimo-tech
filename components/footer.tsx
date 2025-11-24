@@ -43,11 +43,11 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Resources</h3>
             <ul className="space-y-2 text-sm">
-              <li>
+              {/* <li>
                 <Link href="/resources" className="opacity-90 hover:opacity-100">
                   Blog
                 </Link>
-              </li>
+              </li> */}
               <li>
                 <Link href="/case-studies" className="opacity-90 hover:opacity-100">
                   Case Studies
