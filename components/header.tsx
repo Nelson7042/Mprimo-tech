@@ -11,7 +11,7 @@ export default function Header() {
 
   const services = [
     { name: "Managed IT Services", href: "/services/managed-it" },
-    { name: "Cybersecurity", href: "/services/cybersecurity" },
+    { name: "Risk Analysis", href: "/services/risk-analysis" },
     { name: "Cloud & Infrastructure", href: "/services/cloud" },
     { name: "Digital Workplace", href: "/services/digital-workplace" },
     { name: "Network & Connectivity", href: "/services/network" },
@@ -78,7 +78,7 @@ export default function Header() {
           {/* CTA Button */}
           <div className="hidden md:flex">
             <Button asChild className="bg-primary hover:bg-primary/90 text-white">
-              <Link href="/contact">Book Consultation</Link>
+              <Link href="/book-consultation">Book Consultation</Link>
             </Button>
           </div>
 
@@ -128,7 +128,7 @@ export default function Header() {
               Contact
             </Link>
             <Button asChild className="mt-4 w-full bg-primary hover:bg-primary/90 text-white">
-              <Link href="/contact">Book Consultation</Link>
+              <Link href="/book-consultation">Book Consultation</Link>
             </Button>
           </div>
         )}

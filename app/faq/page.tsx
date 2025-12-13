@@ -2,108 +2,88 @@ import Header from "@/components/header"
 import Footer from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { ChevronDown, MessageCircle, Calendar, BookOpen } from "lucide-react"
 
 export default function FAQPage() {
   const faqs = [
     {
-      category: "General",
+      category: "Getting to Know Us",
       questions: [
         {
-          q: "What makes MPrimo Tech different from other IT service providers?",
-          a: "We combine deep technical expertise with a genuine focus on your business outcomes. Our consultancy approach means we don't just provide services—we partner with you to drive IT strategy aligned with your goals. With 15 years of experience and 500+ enterprise clients, we bring industry-leading expertise.",
+          q: "Why should we choose MPrimo over other IT providers?",
+          a: "Honestly, most top-tier IT firms have similar certifications and tools. Where we differ is our mindset. We don't view ourselves as 'external support'—we act like your internal department that just happens to be in a different building. We don't just fix what breaks; we look for why it broke and how to stop it from happening again.",
         },
         {
-          q: "What size companies do you work with?",
-          a: "We primarily serve mid-market to enterprise organizations with 200+ employees. However, we're flexible and can adapt our services to different organization sizes depending on requirements.",
+          q: "Are we too small (or too big) for you?",
+          a: "Our sweet spot is usually organizations with 200+ employees, as that's where IT complexity really starts to demand a dedicated enterprise strategy. However, if you're a rapidly growing smaller team with complex needs, we should definitely talk. We build systems that scale.",
         },
         {
-          q: "How quickly can you onboard us?",
-          a: "Typical onboarding takes 2-4 weeks depending on environment complexity. We work to minimize disruption with careful planning and phased implementation. Emergency situations are handled expeditiously.",
+          q: "How messy is the onboarding process?",
+          a: "We hate disruption as much as you do. A typical onboarding takes 2-4 weeks because we measure twice and cut once. We spend the early days just mapping your environment so that when we flip the switch, your team hardly notices—until things start running faster, of course.",
         },
       ],
     },
     {
-      category: "Services",
+      category: "Support & Services",
       questions: [
         {
-          q: "Do you offer 24/7 support?",
-          a: "Yes, all managed IT service plans include 24/7 support for critical issues. Standard support hours are 8am-6pm PT for non-critical issues, with 24/7 escalation for emergencies.",
+          q: "If our server goes down at 3 AM, who answers the phone?",
+          a: "A human. Computers don't sleep, and neither do cyber threats, so we maintain true 24/7/365 coverage for critical issues. You won't get a voicemail; you'll get an engineer who knows your infrastructure.",
         },
         {
-          q: "Can we combine multiple services?",
-          a: "Absolutely. Most clients use a combination of services. We recommend starting with an assessment to understand your complete needs and recommend the optimal service mix.",
+          q: "We have some on-premise servers and some Cloud. Can you handle the mix?",
+          a: "Absolutely. In fact, that's the reality for 90% of our clients. We specialize in hybrid environments. Whether your data lives in AWS, Azure, Google Cloud, or a server closet down the hall, we manage it all through a single pane of glass.",
         },
         {
-          q: "What about hybrid cloud environments?",
-          a: "We specialize in hybrid and multi-cloud environments. We can manage infrastructure across AWS, Azure, GCP, and on-premises systems seamlessly.",
+          q: "Do we have to buy a specific 'package'?",
+          a: "No. cookie-cutter solutions rarely fit perfectly. We usually start with an assessment of what you have vs. what you need, then we build a service mix that fills the gaps. You shouldn't pay for services you don't use.",
         },
       ],
     },
     {
-      category: "B2B IT Contracts",
+      category: "Contracts & Commitments",
       questions: [
         {
-          q: "What is included in a B2B IT Contract?",
-          a: "B2B contracts include Master Service Agreement (MSA), Statement of Work (SOW), SLA guarantees, compliance standards, dedicated account manager, and formal performance metrics with service credits if we don't meet commitments.",
+          q: "Are there hidden fees in the contract?",
+          a: "We believe in 'No Surprise' billing. Our contracts (Master Service Agreement and Statement of Work) are written in plain English. We outline exactly what is covered and what isn't. If a project falls outside the scope, we discuss costs *before* we do the work, not after.",
         },
         {
-          q: "What SLAs do you offer?",
-          a: "We offer tiered SLAs: Standard (99.0% uptime), Professional (99.5%), and Enterprise (99.95%). Response times range from 4 hours for critical issues to 48 hours for low-priority.",
+          q: "What happens if you miss a guarantee (SLA)?",
+          a: "We put our money where our mouth is. Our Service Level Agreements are legally binding. If we fall short of our guaranteed uptime or response times, we issue service credits. We are incentivized to keep you running perfectly.",
         },
         {
-          q: "What compliance standards are supported?",
-          a: "We support GDPR, HIPAA, PCI-DSS, SOC 2, ISO 27001, NIST, and other standards. Compliance is built into all B2B contracts.",
+          q: "Can you handle our compliance paperwork?",
+          a: "Yes. Whether it's GDPR, HIPAA, SOC 2, or ISO 27001, we don't just keep you secure—we help you prove it. We can manage the evidence collection and technical controls required to pass your audits.",
         },
       ],
     },
     {
-      category: "Pricing",
+      category: "Money Matters",
       questions: [
         {
-          q: "How is pricing structured?",
-          a: "Pricing is customized based on user count, device count, service scope, and SLA tier. We provide detailed proposals with transparent pricing. Volume discounts are available for multi-year commitments.",
+          q: "How much is this going to cost?",
+          a: "Because every IT environment is different (some have 500 users on iPads, others have 200 users on high-power workstations), we don't have a flat rate. We price based on complexity, user count, and your desired SLA tier. We'll provide a transparent proposal after a brief discovery call.",
         },
         {
-          q: "Do you offer fixed-price contracts?",
-          a: "Yes, we offer both fixed-price and time-and-materials engagement models. Fixed-price is common for defined projects; managed services typically use fixed monthly pricing.",
+          q: "Do you offer fixed-price projects?",
+          a: "Yes. For specific initiatives like a cloud migration or a security audit, we prefer fixed pricing so you can budget accurately. For ongoing management, we use a predictable monthly flat fee.",
         },
         {
-          q: "What are typical cost savings?",
-          a: "Clients typically see 30-50% cost reductions through infrastructure optimization, eliminating redundant systems, and leveraging automation. Actual savings depend on your current environment.",
+          q: "Is this really cheaper than hiring our own team?",
+          a: "Usually, yes. To replicate what we offer, you'd need to hire a CIO, a CISO, Senior Network Engineers, and a Help Desk team—plus pay for their benefits and tools. With us, you get that entire bench of experts for less than the cost of a few full-time senior hires.",
         },
       ],
     },
     {
-      category: "Security & Compliance",
+      category: "Security & Safety",
       questions: [
         {
-          q: "How do you ensure data security?",
-          a: "We implement multi-layered security including encryption, access controls, threat detection, regular audits, and compliance monitoring. All data is encrypted at rest and in transit.",
+          q: "How do you keep our data safe?",
+          a: "We take a 'assume breach' mentality. We use multi-layered security: military-grade encryption, strict access controls, 24/7 threat hunting, and automated compliance checks. We treat your data like it's our own.",
         },
         {
-          q: "What about disaster recovery?",
-          a: "All managed IT plans include backup and disaster recovery. We provide RTO (Recovery Time Objective) of 1-4 hours depending on plan, with regular testing to ensure readiness.",
-        },
-        {
-          q: "How often do you perform security audits?",
-          a: "We perform continuous monitoring with quarterly formal assessments. Penetration testing is available annually or more frequently for high-security environments.",
-        },
-      ],
-    },
-    {
-      category: "Technical",
-      questions: [
-        {
-          q: "What technologies do you support?",
-          a: "We support all major platforms: Windows, Linux, macOS, AWS, Azure, GCP, VMware, Hyper-V, and hundreds of business applications. If we don't support something, we quickly become expert.",
-        },
-        {
-          q: "Can you migrate from another provider?",
-          a: "Yes, we specialize in migrations. We work to make transitions seamless with detailed planning, parallel running when needed, and careful cutover procedures.",
-        },
-        {
-          q: "Do you help with vendor management?",
-          a: "Yes, we help evaluate vendors, negotiate contracts, manage relationships, and ensure vendor SLAs are met. We serve as your single point of contact.",
+          q: "What if we get hit by Ransomware?",
+          a: "We design systems to survive the worst case. Our disaster recovery plans aim for an RTO (Recovery Time Objective) of 1-4 hours. We test these backups regularly to ensure that if the worst happens, it's a minor inconvenience, not a business-ending event.",
         },
       ],
     },
@@ -116,30 +96,38 @@ export default function FAQPage() {
         {/* Hero Section */}
         <section className="py-20 bg-gradient-to-br from-primary to-primary/80 text-white">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h1 className="text-5xl sm:text-6xl font-bold mb-6">Frequently Asked Questions</h1>
-            <p className="text-xl opacity-90 max-w-3xl">
-              Find answers to common questions about our services, pricing, and partnership approach.
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
+              You Have Questions. <br className="hidden sm:block" /> We Have Answers.
+            </h1>
+            <p className="text-lg sm:text-xl opacity-90 max-w-3xl">
+              Hiring an IT partner is a big decision. Here is the honest truth about how we work, what we cost, and how we protect your business.
             </p>
           </div>
         </section>
 
         {/* FAQ Content */}
         <section className="py-16 bg-background">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
             {faqs.map((section, sectionIndex) => (
-              <div key={sectionIndex} className="mb-16">
-                <h2 className="text-2xl font-bold text-foreground mb-8">{section.category}</h2>
+              <div key={sectionIndex} className="mb-12 last:mb-0">
+                <h2 className="text-2xl font-bold text-foreground mb-6 flex items-center gap-3">
+                  {section.category}
+                </h2>
                 <div className="space-y-4">
                   {section.questions.map((faq, qIndex) => (
                     <details
                       key={qIndex}
-                      className="group border border-border rounded-lg p-4 hover:border-primary hover:shadow-md transition cursor-pointer"
+                      className="group border border-border/60 bg-white dark:bg-card rounded-xl hover:border-primary/50 transition duration-200 overflow-hidden"
                     >
-                      <summary className="flex justify-between items-start font-semibold text-foreground">
-                        <span className="text-left pr-4">{faq.q}</span>
-                        <span className="flex-shrink-0 group-open:rotate-180 transition ml-2">▼</span>
+                      <summary className="flex justify-between items-center font-semibold text-foreground p-5 cursor-pointer list-none select-none focus:outline-none">
+                        <span className="text-base sm:text-lg leading-snug pr-4">{faq.q}</span>
+                        <ChevronDown className="h-5 w-5 flex-shrink-0 text-primary transition-transform duration-300 group-open:-rotate-180" />
                       </summary>
-                      <p className="mt-4 text-muted-foreground leading-relaxed hidden group-open:block">{faq.a}</p>
+                      <div className="px-5 pb-5 pt-0">
+                        <p className="text-muted-foreground leading-relaxed text-base border-t border-border/40 pt-4">
+                          {faq.a}
+                        </p>
+                      </div>
                     </details>
                   ))}
                 </div>
@@ -151,27 +139,44 @@ export default function FAQPage() {
         {/* Additional Help */}
         <section className="py-16 bg-white border-t border-border">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="text-center p-8 rounded-lg bg-secondary/30 hover:shadow-lg transition">
-                <h3 className="text-xl font-bold text-foreground mb-3">Didn't find your answer?</h3>
-                <p className="text-muted-foreground mb-6">
-                  Our support team is ready to help with any additional questions.
+            <div className="text-center mb-10">
+              <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3">Still have questions?</h2>
+              <p className="text-muted-foreground">We are happy to jump on a call and clarify anything that's unclear.</p>
+            </div>
+            
+            <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              <div className="p-6 sm:p-8 rounded-2xl bg-secondary/20 hover:bg-secondary/40 hover:shadow-sm transition border border-border/50 flex flex-col items-center text-center">
+                <MessageCircle className="h-10 w-10 text-primary mb-4" />
+                <h3 className="text-lg font-bold text-foreground mb-2">Chat with Support</h3>
+                <p className="text-sm text-muted-foreground mb-6">
+                  Got a quick question? Our team is ready to help you find the right direction.
                 </p>
-                <Button asChild className="bg-primary hover:bg-primary/90 text-white">
+                <Button asChild variant="outline" className="w-full mt-auto">
                   <Link href="/contact">Contact Us</Link>
                 </Button>
               </div>
-              <div className="text-center p-8 rounded-lg bg-secondary/30 hover:shadow-lg transition">
-                <h3 className="text-xl font-bold text-foreground mb-3">Ready to discuss your needs?</h3>
-                <p className="text-muted-foreground mb-6">Schedule a free consultation with our IT experts.</p>
-                <Button asChild className="bg-primary hover:bg-primary/90 text-white">
+
+              <div className="p-6 sm:p-8 rounded-2xl bg-secondary/20 hover:bg-secondary/40 hover:shadow-sm transition border border-border/50 flex flex-col items-center text-center relative overflow-hidden">
+                <div className="absolute top-0 right-0 p-3">
+                   <span className="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Popular</span>
+                </div>
+                <Calendar className="h-10 w-10 text-primary mb-4" />
+                <h3 className="text-lg font-bold text-foreground mb-2">Book a Consultation</h3>
+                <p className="text-sm text-muted-foreground mb-6">
+                  Schedule a free 30-minute discovery call with a senior IT strategist.
+                </p>
+                <Button asChild className="w-full mt-auto bg-primary text-white hover:bg-primary/90">
                   <Link href="/contact">Book Consultation</Link>
                 </Button>
               </div>
-              <div className="text-center p-8 rounded-lg bg-secondary/30 hover:shadow-lg transition">
-                <h3 className="text-xl font-bold text-foreground mb-3">Learn More</h3>
-                <p className="text-muted-foreground mb-6">Browse our resources, case studies, and blog for insights.</p>
-                <Button asChild className="bg-primary hover:bg-primary/90 text-white">
+
+              <div className="p-6 sm:p-8 rounded-2xl bg-secondary/20 hover:bg-secondary/40 hover:shadow-sm transition border border-border/50 flex flex-col items-center text-center">
+                <BookOpen className="h-10 w-10 text-primary mb-4" />
+                <h3 className="text-lg font-bold text-foreground mb-2">Read Success Stories</h3>
+                <p className="text-sm text-muted-foreground mb-6">
+                  See how we've helped other companies navigate these exact challenges.
+                </p>
+                <Button asChild variant="outline" className="w-full mt-auto">
                   <Link href="/resources">Explore Resources</Link>
                 </Button>
               </div>
@@ -180,14 +185,14 @@ export default function FAQPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-16 bg-primary text-white">
+        <section className="py-20 bg-primary text-white">
           <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl font-bold mb-4">Ready to Partner With Us?</h2>
-            <p className="text-lg opacity-90 mb-8">
-              Let's discuss how MPrimo Tech can help transform your IT infrastructure.
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Let's solve your IT challenges.</h2>
+            <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
+              Stop worrying about uptime, compliance, and security. Let us handle the tech so you can handle business.
             </p>
-            <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
-              <Link href="/contact">Get Started Today</Link>
+            <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90 font-semibold px-8 h-12">
+              <Link href="/contact">Start the Conversation</Link>
             </Button>
           </div>
         </section>

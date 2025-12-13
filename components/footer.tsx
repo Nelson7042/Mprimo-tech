@@ -22,13 +22,28 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/services/cybersecurity" className="opacity-90 hover:opacity-100">
-                  Cybersecurity
+                <Link href="/services/risk-analysis" className="opacity-90 hover:opacity-100">
+                  Risk Analysis
                 </Link>
               </li>
               <li>
                 <Link href="/services/cloud" className="opacity-90 hover:opacity-100">
                   Cloud & Infrastructure
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/digital-workplace" className="opacity-90 hover:opacity-100">
+                  Digital Workplace
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/network" className="opacity-90 hover:opacity-100">
+                  Network & Connectivity
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/backup" className="opacity-90 hover:opacity-100">
+                  Backup & Continuity
                 </Link>
               </li>
               <li>

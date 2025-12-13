@@ -6,6 +6,20 @@ export default function ManagedITPage() {
     <ServiceTemplate
       title="Managed IT Services"
       subtitle="Proactive monitoring, maintenance, and support for your entire IT infrastructure"
+      problems={[
+        "Your team spends more time fixing IT issues than growing the business",
+        "Unexpected downtime costs thousands in lost productivity and revenue",
+        "You're always reacting to problems instead of preventing them",
+        "IT costs are unpredictable with surprise repair bills",
+        "Your current IT support only responds when things break"
+      ]}
+      solutions={[
+        "24/7 proactive monitoring catches issues before they impact your business",
+        "Predictable monthly costs with no surprise repair bills",
+        "Your team focuses on core business while we handle all IT complexities",
+        "99.5% uptime guarantee with financial penalties if we miss targets",
+        "Strategic IT planning that scales with your business growth"
+      ]}
       overview="Our Managed IT Services provide comprehensive oversight of your entire IT environment. We combine 24/7 monitoring, proactive maintenance, and expert support to ensure your systems run optimally. This allows your team to focus on core business activities while we handle the technical complexities."
       features={[
         "24/7 Proactive System Monitoring",

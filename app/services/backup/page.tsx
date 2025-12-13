@@ -6,6 +6,20 @@ export default function BackupPage() {
     <ServiceTemplate
       title="Backup & Business Continuity"
       subtitle="Ensure business continuity with robust backup and disaster recovery solutions"
+      problems={[
+        "You don't know if your backups actually work until disaster strikes",
+        "Ransomware can encrypt both your data and your backups",
+        "Manual backup processes are unreliable and often forgotten",
+        "Recovery takes days or weeks, costing massive revenue loss",
+        "Compliance requires backup retention you can't manage"
+      ]}
+      solutions={[
+        "Automated daily backups with verified integrity testing",
+        "Ransomware-proof isolated backup storage",
+        "Disaster recovery plans tested quarterly",
+        "Rapid recovery in hours, not days",
+        "Compliance-ready retention and reporting"
+      ]}
       overview="Data loss can be catastrophic. Our Backup & Business Continuity solutions ensure your critical systems and data are protected and quickly recoverable. We combine backup automation, testing, and disaster recovery planning to minimize downtime."
       features={[
         "Automated Daily Backups",

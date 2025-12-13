@@ -6,6 +6,20 @@ export default function CloudPage() {
     <ServiceTemplate
       title="Cloud & Infrastructure"
       subtitle="Scalable cloud solutions and infrastructure management for modern enterprises"
+      problems={[
+        "Your on-premise servers are expensive to maintain and upgrade",
+        "You can't scale quickly when business demands change",
+        "Disaster recovery is complex and untested",
+        "Cloud costs are spiraling out of control with no visibility",
+        "Your team lacks cloud expertise for secure migrations"
+      ]}
+      solutions={[
+        "Modern cloud infrastructure that scales automatically with demand",
+        "40-60% cost reduction through optimization and right-sizing",
+        "Built-in disaster recovery with 99.99% uptime guarantee",
+        "Complete cost visibility and optimization strategies",
+        "Expert-managed migrations with zero downtime"
+      ]}
       overview="Migrate to the cloud with confidence. We design, deploy, and manage cloud infrastructure tailored to your needs. From multi-cloud strategies to hybrid environments, we optimize cost, performance, and security. Our expertise spans AWS, Azure, GCP, and private cloud solutions."
       features={[
         "Multi-Cloud Strategy & Optimization",

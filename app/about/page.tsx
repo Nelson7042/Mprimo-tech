@@ -5,29 +5,30 @@ import Link from "next/link";
 import { Award, Users, Zap, Target } from "lucide-react";
 
 export default function AboutPage() {
+  // Although currently commented out in your render, I've updated these just in case you use them.
   const team = [
     {
       name: "Robert Wilson",
       role: "Chief Executive Officer",
-      bio: "Former CTO at Fortune 500 tech company with 20 years in IT leadership.",
+      bio: "Tech veteran with a passion for building teams that solve real-world problems.",
       icon: "👨💼",
     },
     {
       name: "Jennifer Martinez",
       role: "Chief Technology Officer",
-      bio: "Cloud architect specializing in enterprise infrastructure and security.",
+      bio: "Cloud architect who believes technology should simplify work, not complicate it.",
       icon: "👩💼",
     },
     {
       name: "Michael Chen",
       role: "VP of Cybersecurity",
-      bio: "Cybersecurity expert with CISM and CISSP certifications.",
+      bio: "Dedicated to keeping client data safe in an increasingly complex digital world.",
       icon: "👨💻",
     },
     {
       name: "Sarah Johnson",
       role: "VP of Client Services",
-      bio: "Customer success leader focused on long-term client relationships.",
+      bio: "Champion for the client voice, ensuring every partnership is built on trust.",
       icon: "👩💼",
     },
   ];
@@ -35,36 +36,36 @@ export default function AboutPage() {
   const values = [
     {
       icon: <Target className="h-6 w-6 sm:h-8 sm:w-8" />,
-      title: "Client-Centric",
+      title: "Impact First",
       description:
-        "Your success is our success. We focus on understanding your business goals.",
+        "We don't just close tickets; we solve problems. We focus on the outcomes that actually move the needle for your business.",
     },
     {
       icon: <Zap className="h-6 w-6 sm:h-8 sm:w-8" />,
-      title: "Innovation",
+      title: "Curiosity",
       description:
-        "We stay ahead of technology trends and bring cutting-edge solutions.",
+        "Technology never stops changing, and neither do we. We're constantly learning so we can bring you the best solutions, not just the easiest ones.",
     },
     {
       icon: <Award className="h-6 w-6 sm:h-8 sm:w-8" />,
-      title: "Excellence",
+      title: "Pride in Craft",
       description:
-        "We maintain highest standards of quality and professionalism.",
+        "We sweat the small stuff. From clean code to clear communication, we believe quality is found in the details.",
     },
     {
       icon: <Users className="h-6 w-6 sm:h-8 sm:w-8" />,
-      title: "Partnership",
-      description: "We work as an extension of your team, not just a vendor.",
+      title: "One Team",
+      description: "We don't hide behind contracts. We work alongside you, celebrating the wins and tackling the challenges together.",
     },
   ];
 
   const timeline = [
-    { year: "2010", event: "Founded MPrimo Tech" },
-    { year: "2013", event: "Expanded to 50+ employees" },
-    { year: "2016", event: "Achieved ISO 27001 certification" },
-    { year: "2018", event: "Opened second office" },
-    { year: "2021", event: "Reached 250+ team members" },
-    { year: "2024", event: "Serving 500+ enterprise clients" },
+    { year: "2010", event: "MPrimo Tech is born" },
+    { year: "2013", event: "Grew to a family of 50+" },
+    { year: "2016", event: "Solidified our security standards (ISO 27001)" },
+    { year: "2018", event: "Expanded our footprint with a second office" },
+    { year: "2021", event: "Welcomed our 250th team member" },
+    { year: "2024", event: "Trusted by over 500 enterprises" },
   ];
 
   return (
@@ -75,10 +76,10 @@ export default function AboutPage() {
         <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-primary to-primary/80 text-white">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6">
-              About MPrimo Tech
+              More Than Just Tech Support.
             </h1>
             <p className="text-base sm:text-lg lg:text-xl opacity-90 max-w-3xl px-2">
-            Delivering World Class Enterprise IT Solutions with Unmatched Expertise.
+              We strip away the complexity of enterprise IT so you can focus on what matters most-growing your company.
             </p>
           </div>
         </section>
@@ -87,29 +88,17 @@ export default function AboutPage() {
         <section className="py-8 sm:py-12 lg:py-16 bg-white">
           <div className="mx-auto max-w-4xl px-3 sm:px-6 lg:px-8">
             <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4 sm:mb-6">
-              Our Story
+              How We Started
             </h2>
             <div className="space-y-3 sm:space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
               <p>
-                MPrimo Tech was founded with a simple mission: to empower
-                organizations with reliable, innovative IT solutions. What began
-                as a small consulting practice has grown into a trusted
-                technology partner supporting businesses across multiple
-                industries worldwide.
+                MPrimo Tech didn’t start in a boardroom; it started with a realisation. We noticed that too many organisations were drowning in tech complexity rather than being empowered by it. They were buying expensive tools but missing the human strategy to make them work. We wanted to change that.
               </p>
               <p>
-                Over the years, we’ve learned that successful IT goes beyond
-                tools and systems it requires truly understanding each client’s
-                goals, aligning technology with their ambitions, and delivering
-                consistent, dependable support.
+                Over the years, we’ve learned that great IT is not just about servers, firewalls, and uptime statistics. It's about understanding the late-night deadlines you need to meet and the ambitious goals you’ve set for your stakeholders.
               </p>
               <p>
-                Today, we operate with a large, highly experienced team of
-                engineers and technology specialists located across the United
-                States, the United Kingdom, Africa, Europe, Asia, and other
-                regions. Our global experts are always within reach MPrimo Tech
-                is just a click and a call away, ready to provide support
-                whenever our clients need it.
+                Today, our team spans the globe, from the US and UK to Africa, Europe, and Asia, but our mindset remains local. Whether we're across the street or across the ocean, we are not just a supplier you call when things break. We are the partners you call to help you build what's next.
               </p>
             </div>
           </div>
@@ -124,10 +113,7 @@ export default function AboutPage() {
                   Our Mission
                 </h3>
                 <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                  To empower enterprises with reliable, innovative IT solutions
-                  that drive business transformation and growth. We partner with
-                  our clients to understand their unique challenges and deliver
-                  technology that works.
+                  To make technology the easiest part of your business day. We exist to handle the digital chaos, giving you the clarity and stability you need to drive transformation and growth.
                 </p>
               </div>
               <div className="p-4 sm:p-6 lg:p-8 rounded-lg bg-white border border-border">
@@ -135,9 +121,7 @@ export default function AboutPage() {
                   Our Vision
                 </h3>
                 <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                  To be the most trusted IT partner for enterprises seeking to
-                  leverage technology as a competitive advantage. We envision a
-                  future where IT is seamless, secure, and strategic.
+                  We see a future where IT bridges the gap between where you are and where you want to go. We strive to be the partner that turns "technology" from a headache into your biggest competitive advantage.
                 </p>
               </div>
             </div>
@@ -148,7 +132,7 @@ export default function AboutPage() {
         <section className="py-8 sm:py-12 lg:py-16 bg-white">
           <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
             <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center mb-8 sm:mb-10 lg:mb-12">
-              Our Core Values
+              What Drives Us
             </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
               {values.map((value, index) => (
@@ -171,86 +155,21 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Leadership Team */}
-        {/* <section className="py-8 sm:py-12 lg:py-16 bg-background">
-          <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
-            <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center mb-8 sm:mb-10 lg:mb-12">
-              Leadership Team
-            </h2>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-              {team.map((member, index) => (
-                <div
-                  key={index}
-                  className="text-center p-4 sm:p-6 rounded-lg bg-white border border-border hover:shadow-lg transition"
-                >
-                  <div className="text-3xl sm:text-4xl lg:text-5xl mb-2 sm:mb-3">
-                    {member.icon}
-                  </div>
-                  <h3 className="text-sm sm:text-base lg:text-lg font-bold text-foreground mb-1">
-                    {member.name}
-                  </h3>
-                  <p className="text-xs sm:text-sm font-semibold text-primary mb-2 sm:mb-3">
-                    {member.role}
-                  </p>
-                  <p className="text-xs text-muted-foreground">{member.bio}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section> */}
-
-        {/* Timeline */}
-        {/* <section className="py-8 sm:py-12 lg:py-16 bg-white">
-          <div className="mx-auto max-w-4xl px-3 sm:px-6 lg:px-8">
-            <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center mb-8 sm:mb-10 lg:mb-12">Our Journey</h2>
-            <div className="space-y-6 sm:space-y-8">
-              {timeline.map((item, index) => (
-                <div key={index} className="flex gap-4 sm:gap-6">
-                  <div className="flex-shrink-0">
-                    <div className="flex items-center justify-center h-10 w-10 sm:h-12 sm:w-12 rounded-lg bg-primary text-white text-xs sm:text-sm font-bold">
-                      {item.year}
-                    </div>
-                  </div>
-                  <div className="pt-1 sm:pt-2">
-                    <p className="text-sm sm:text-base text-foreground font-semibold">{item.event}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section> */}
-
-        {/* Certifications */}
-        {/* <section className="py-8 sm:py-12 lg:py-16 bg-background border-y border-border">
-          <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
-            <h2 className="text-2xl sm:text-3xl font-bold text-foreground text-center mb-8 sm:mb-10 lg:mb-12">Certifications & Accreditations</h2>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-              {["ISO 27001", "SOC 2 Type II", "GDPR Compliant", "Microsoft Gold Partner"].map((cert, index) => (
-                <div key={index} className="text-center p-4 sm:p-6 rounded-lg bg-white border border-border">
-                  <Award className="h-6 w-6 sm:h-8 sm:w-8 text-primary mx-auto mb-2 sm:mb-3" />
-                  <p className="text-sm sm:text-base font-semibold text-foreground">{cert}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section> */}
-
         {/* CTA */}
         <section className="py-8 sm:py-12 lg:py-16 bg-primary text-white">
           <div className="mx-auto max-w-3xl px-3 sm:px-6 lg:px-8 text-center">
             <h2 className="text-2xl sm:text-3xl font-bold mb-3 sm:mb-4">
-              Join Our Growing Client Base
+              Ready to Upgrade Your IT Experience?
             </h2>
             <p className="text-sm sm:text-base lg:text-lg opacity-90 mb-6 sm:mb-8 px-2">
-              Experience the difference of working with a trusted, experienced
-              IT partner.
+              Every day you delay securing your IT, the risk and the cost grows. The smart companies fix it before it breaks. Let’s talk.
             </p>
             <Button
               asChild
               size="lg"
               className="bg-white text-primary hover:bg-white/90"
             >
-              <Link href="/contact">Start Your Journey</Link>
+              <Link href="/contact">Let's Talk</Link>
             </Button>
           </div>
         </section>

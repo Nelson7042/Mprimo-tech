@@ -77,14 +77,22 @@ export default function ContactPage() {
       <main>
         {/* Hero Section */}
         <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-primary to-primary/80 text-white">
-          <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 text-center">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6">
               Get In Touch
             </h1>
-            <p className="text-base sm:text-lg lg:text-xl opacity-90 max-w-3xl px-2">
+            <p className="text-base sm:text-lg lg:text-xl opacity-90 max-w-3xl mx-auto px-2 mb-6">
               We're here to help. Contact our team to discuss your IT needs and
               how we can support your business.
             </p>
+            <div className="max-w-md mx-auto text-sm sm:text-base">
+              <p className="font-semibold mb-3">Schedule a short call. You'll get:</p>
+              <ul className="space-y-2 text-left inline-block">
+                <li>• Honest assessment of your current setup</li>
+                <li>• Clear options tailored to your goals</li>
+                <li>• Zero pressure, just straight answers</li>
+              </ul>
+            </div>
           </div>
         </section>
 

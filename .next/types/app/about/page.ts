@@ -1,4 +1,4 @@
-// File: /Users/mac/Downloads/codes/mprimo_landing/v0-mp-rimo-tech-website/app/about/page.tsx
+// File: C:\Users\Solextin\Documents\Nelson\website\mprimo-tech\app\about\page.tsx
 import * as entry from '../../../../app/about/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

@@ -2,7 +2,7 @@ import Header from "@/components/header"
 import Footer from "@/components/footer"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { CheckCircle, ArrowLeft } from "lucide-react"
+import { CheckCircle, ArrowLeft, Quote } from "lucide-react"
 
 // Sample case study data
 const caseStudies: Record<string, any> = {
@@ -11,132 +11,135 @@ const caseStudies: Record<string, any> = {
     company: "International Banking Group",
     industry: "Financial Services",
     overview:
-      "A major international bank required modernization of its aging IT infrastructure to support growth and meet SOX compliance requirements.",
+      "When a major international bank realized their legacy systems were becoming a bottleneck for innovation rather than a foundation for it, they came to us. They needed to modernize not just to check a compliance box, but to future-proof their entire operation.",
     challenge: `
-      The bank's infrastructure was built on legacy systems running in aging data centers. This created several challenges:
-      - High operational costs with inefficient resource utilization
-      - Compliance risks with SOX requirements
-      - Limited scalability for business growth
-      - Security vulnerabilities in legacy systems
-      - Inconsistent disaster recovery capabilities
+      The bank was stuck in a difficult position. Their infrastructure was built on aging data centers that were expensive to maintain and increasingly difficult to secure. 
+      
+      They were facing:
+      • Sky-high operational costs due to inefficient resource usage.
+      • sleepless nights over SOX compliance risks.
+      • A rigid system that made launching new digital features a months-long ordeal.
+      • A lack of confidence in their disaster recovery plans.
     `,
     solution: `
-      MPrimo Tech designed and implemented a comprehensive infrastructure modernization:
-      - Migration to cloud infrastructure with multi-region redundancy
-      - Implementation of advanced security controls
-      - Automation of compliance monitoring
-      - Modern disaster recovery and business continuity infrastructure
-      - Staff training on new infrastructure and processes
+      We didn't just "lift and shift" their mess to the cloud. We reimagined how their infrastructure should work. MPrimo Tech executed a complete modernization strategy that included:
+      
+      • Migrating critical workloads to a resilient, multi-region cloud architecture.
+      • Automating the heavy lifting of compliance monitoring so their team could stop manually checking boxes.
+      • Implementing a "security-first" design that protects data at every layer.
+      • Training their internal team, ensuring they held the keys to their new kingdom.
     `,
     results: [
-      "40% reduction in infrastructure costs",
-      "99.99% uptime achievement (up from 98%)",
-      "Zero security incidents or compliance violations",
-      "Reduced time to deploy new applications",
-      "Improved disaster recovery with RTO of 1 hour",
+      "Cut infrastructure costs by 40% immediately",
+      "Achieved 99.99% uptime (sleeping easier at night)",
+      "Zero security incidents during and after migration",
+      "New features now deploy in days, not months",
+      "Disaster recovery time reduced to just 1 hour",
     ],
     testimonial:
-      "MPrimo Tech transformed our infrastructure. They understood our compliance requirements and delivered a solution that meets regulatory demands while reducing costs. We now have the scalability to support future growth.",
+      "MPrimo Tech didn't just upgrade our servers; they upgraded our confidence. We finally have a system that moves as fast as our customers do, without sacrificing the security a bank requires.",
     testimonialAuthor: "Chief Technology Officer, International Banking Group",
   },
   "healthcare-security-implementation": {
-    title: "Healthcare Network Security Implementation",
+    title: "Healthcare Network Security Overhaul",
     company: "Regional Medical Center",
     industry: "Healthcare",
     overview:
-      "A multi-facility healthcare network needed comprehensive security implementation to achieve HIPAA compliance across all locations.",
+      "In healthcare, data security isn't just about privacy—it's about patient safety. A multi-facility network needed to lock down their sensitive data without locking out their doctors and nurses.",
     challenge: `
-      The healthcare network faced significant security challenges:
-      - HIPAA compliance requirements across multiple facilities
-      - Patient data protection across diverse systems
-      - Integration of medical devices and EHR systems
-      - Staff training on security protocols
-      - Regular security testing and audits
+      The medical center was growing, but their security posture hadn't kept up. With doctors needing instant access to records across different locations and devices, the IT team was overwhelmed.
+      
+      The friction points included:
+      • Balancing strict HIPAA compliance with the need for speed in the ER.
+      • Protecting patient data across a patchwork of legacy medical devices.
+      • A staff that viewed security protocols as "barriers" rather than safeguards.
+      • The looming threat of ransomware targeting healthcare providers.
     `,
     solution: `
-      We implemented a comprehensive security framework:
-      - HIPAA-compliant network architecture
-      - Encryption of all patient data at rest and in transit
-      - Advanced threat detection and monitoring
-      - Regular penetration testing
-      - Staff security awareness training
-      - Backup and disaster recovery systems
+      We implemented a security framework that works in the background, keeping data safe without slowing down care. Our approach included:
+      
+      • Designing a HIPAA-compliant network that follows the patient, not the device.
+      • deploying military-grade encryption that is transparent to the end-user.
+      • Setting up 24/7 threat hunting to stop attacks before they breach the perimeter.
+      • Conducting human-focused security training that empowered staff rather than scaring them.
     `,
     results: [
-      "100% HIPAA compliance achievement",
+      "Achieved 100% HIPAA compliance across all sites",
       "Zero patient data breaches in 18 months",
-      "Reduced patient care interruptions",
-      "Improved staff security awareness",
-      "Successful external security audits",
+      "Doctors reported faster access to records despite higher security",
+      "Staff phishing simulation pass-rates improved by 200%",
+      "Passed external security audits with flying colors",
     ],
     testimonial:
-      "Patient care and data protection are our top priorities. MPrimo Tech delivered a security solution that protects patient data while enabling our clinical teams to provide excellent care.",
+      "Our biggest fear was that tighter security would slow down our ER. MPrimo Tech proved us wrong. They protected our data while actually making our systems more reliable for our clinical teams.",
     testimonialAuthor: "Chief Medical Officer, Regional Medical Center",
   },
   "manufacturing-smart-factory": {
-    title: "Manufacturing Smart Factory Deployment",
+    title: "Smart Factory Transformation",
     company: "Advanced Manufacturing Inc.",
     industry: "Manufacturing",
     overview:
-      "An advanced manufacturing facility needed to implement Industry 4.0 technologies including IIoT sensors, production monitoring, and supply chain integration.",
+      "A leading manufacturer wanted to stop guessing and start knowing. They needed to bridge the gap between their physical machinery and their digital data to embrace Industry 4.0.",
     challenge: `
-      The manufacturing facility faced modernization challenges:
-      - Integration of IIoT sensors and devices
-      - Real-time production monitoring and analytics
-      - Supply chain visibility and integration
-      - Cybersecurity for production systems
-      - Legacy system modernization
+      The factory floor was a black box. Management knew what went in and what came out, but everything in between was a mystery until the end-of-month reports.
+      
+      They struggled with:
+      • Unpredicted downtime because machines broke before anyone noticed symptoms.
+      • High material waste due to calibration drift.
+      • A disconnect between the supply chain team and the production floor.
+      • Vulnerable operational technology (OT) that wasn't designed for the internet.
     `,
     solution: `
-      We deployed a comprehensive Smart Factory infrastructure:
-      - IIoT sensor network for production monitoring
-      - Real-time analytics and dashboards
-      - ERP and supply chain system integration
-      - Cybersecurity for operational technology
-      - Staff training on new systems
+      We gave the factory a nervous system. By deploying a Smart Factory infrastructure, we connected the dots between metal and code:
+      
+      • Rolled out an IIoT sensor network to monitor machine health in real-time.
+      • Built "single pane of glass" dashboards for plant managers.
+      • Integrated the production line directly with ERP systems to automate supply ordering.
+      • Secured the operational network to prevent cyber-physical attacks.
     `,
     results: [
-      "25% increase in production efficiency",
-      "Real-time supply chain visibility",
-      "98% equipment uptime (up from 92%)",
-      "40% reduction in material waste",
-      "Zero security incidents in production systems",
+      "Production efficiency jumped by 25%",
+      "Supply chain now reacts automatically to production speed",
+      "Equipment uptime hit 98% thanks to predictive maintenance",
+      "Material waste dropped by 40%",
+      "Complete visibility from raw material to finished product",
     ],
     testimonial:
-      "The smart factory implementation exceeded our expectations. We now have real-time visibility into our entire operation and can make data-driven decisions. The production efficiency gains were significant.",
+      "It feels like someone turned the lights on. We used to run on gut feeling; now we run on data. The efficiency gains paid for the project in less than a year.",
     testimonialAuthor: "Plant Manager, Advanced Manufacturing Inc.",
   },
   "retail-omnichannel-platform": {
-    title: "Retail Omnichannel Platform Launch",
+    title: "Unified Retail Experience Launch",
     company: "Fashion Retail Group",
     industry: "Retail",
     overview:
-      "A major fashion retailer needed to launch an omnichannel platform connecting physical stores, web, and mobile platforms.",
+      "A fashion powerhouse realized their customers didn't see 'online' and 'in-store' as different worlds—so why did their technology? They needed a platform that unified the shopping experience.",
     challenge: `
-      The retail group faced omnichannel challenges:
-      - Connecting inventory across stores and channels
-      - Unified customer experience across touchpoints
-      - Real-time POS system reliability
-      - Customer data integration
-      - Mobile and web platform performance
+      The retailer was fighting their own systems. A customer could buy a shirt online, but the store couldn't process the return. Inventory looked available on the web but was missing from the shelf.
+      
+      The friction was causing:
+      • Frustrated customers abandoning brands due to inconsistent experiences.
+      • Inventory ghost towns (stock that existed but systems couldn't see).
+      • Slow, crash-prone POS systems during peak sales events.
+      • Data silos that made personalized marketing impossible.
     `,
     solution: `
-      We built a comprehensive omnichannel infrastructure:
-      - Cloud-based POS system with real-time inventory
-      - Unified customer data platform
-      - Web and mobile commerce platforms
-      - Real-time inventory synchronization
-      - Analytics and personalization engine
+      We built the bridge between clicks and bricks. Our omnichannel infrastructure created a single source of truth for the brand:
+      
+      • A cloud-native POS system that syncs inventory in real-time, everywhere.
+      • A Unified Customer Data Platform (CDP) so staff knows a VIP client whether they walk in or log in.
+      • High-performance mobile architecture to handle Black Friday traffic spikes.
+      • Smart analytics to predict fashion trends based on cross-channel buying habits.
     `,
     results: [
-      "60% improvement in inventory accuracy",
-      "35% increase in mobile sales",
-      "Seamless omnichannel customer experience",
-      "50% reduction in checkout abandonment",
-      "Improved customer satisfaction scores",
+      "Inventory accuracy improved by 60%",
+      "Mobile sales grew by 35% within the first quarter",
+      "Checkout abandonment dropped by half",
+      "Customer satisfaction scores reached all-time highs",
+      "Returns processing time cut by 70%",
     ],
     testimonial:
-      "The omnichannel platform transformed our business. Customers can now shop seamlessly across our channels, and our inventory is perfectly synchronized. The sales impact has been dramatic.",
+      "MPrimo Tech helped us stop thinking in channels and start thinking about the customer. The transition was seamless, and the impact on our bottom line was immediate.",
     testimonialAuthor: "Chief Technology Officer, Fashion Retail Group",
   },
 }
@@ -149,10 +152,10 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       <>
         <Header />
         <main>
-          <section className="py-20 bg-background">
+          <section className="py-20 bg-background min-h-[50vh] flex flex-col items-center justify-center">
             <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
               <h1 className="text-4xl font-bold text-foreground mb-4">Case Study Not Found</h1>
-              <p className="text-muted-foreground mb-8">The case study you're looking for doesn't exist.</p>
+              <p className="text-muted-foreground mb-8">It seems we took a wrong turn. This case study doesn't exist.</p>
               <Button asChild className="bg-primary hover:bg-primary/90 text-white">
                 <Link href="/resources">Back to Resources</Link>
               </Button>
@@ -169,61 +172,73 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
       <Header />
       <main>
         {/* Breadcrumb */}
-        <section className="py-8 bg-background border-b border-border">
+        <section className="py-6 bg-background border-b border-border">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <Button asChild variant="ghost" className="text-primary hover:bg-primary/10">
-              <Link href="/resources" className="flex items-center gap-2">
-                <ArrowLeft className="h-4 w-4" />
-                Back to Resources
-              </Link>
-            </Button>
+            <Link 
+              href="/resources" 
+              className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              Back to Resources
+            </Link>
           </div>
         </section>
 
         {/* Case Study Header */}
-        <section className="py-16 bg-primary text-white">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <div className="mb-4 flex items-center gap-2 text-white/80 text-sm">
-              <span>{study.industry}</span>
+        <section className="py-16 sm:py-24 bg-primary text-white relative overflow-hidden">
+           {/* Subtle background accent could go here */}
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 relative z-10">
+            <div className="mb-6 inline-flex items-center rounded-full bg-white/10 px-3 py-1 text-sm font-medium text-white/90 backdrop-blur-sm border border-white/20">
+              {study.industry}
             </div>
-            <h1 className="text-4xl sm:text-5xl font-bold mb-6">{study.title}</h1>
-            <p className="text-lg opacity-90">{study.company}</p>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight">
+              {study.title}
+            </h1>
+            <p className="text-xl opacity-90 font-medium">
+              Client: {study.company}
+            </p>
           </div>
         </section>
 
         {/* Overview */}
-        <section className="py-12 bg-background">
+        <section className="py-12 sm:py-16 bg-background">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-foreground mb-6">Overview</h2>
-            <p className="text-lg text-muted-foreground leading-relaxed">{study.overview}</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-6">The Story</h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              {study.overview}
+            </p>
           </div>
         </section>
 
         {/* Challenge */}
-        <section className="py-12 bg-white">
+        <section className="py-12 sm:py-16 bg-white border-y border-border/40">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-foreground mb-6">The Challenge</h2>
-            <p className="text-muted-foreground whitespace-pre-wrap leading-relaxed">{study.challenge}</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-6">The Obstacle</h2>
+            <div className="text-lg text-muted-foreground whitespace-pre-wrap leading-relaxed">
+              {study.challenge}
+            </div>
           </div>
         </section>
 
         {/* Solution */}
-        <section className="py-12 bg-background">
+        <section className="py-12 sm:py-16 bg-background">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-foreground mb-6">Our Solution</h2>
-            <p className="text-muted-foreground whitespace-pre-wrap leading-relaxed">{study.solution}</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-6">How We Helped</h2>
+            <div className="text-lg text-muted-foreground whitespace-pre-wrap leading-relaxed">
+              {study.solution}
+            </div>
           </div>
         </section>
 
         {/* Results */}
-        <section className="py-12 bg-white">
+        <section className="py-12 sm:py-16 bg-white">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-foreground mb-8">Results</h2>
-            <div className="space-y-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-8">The Impact</h2>
+            <div className="grid sm:grid-cols-2 gap-4">
               {study.results.map((result: string, index: number) => (
-                <div key={index} className="flex gap-3 p-4 rounded-lg bg-secondary/50">
-                  <CheckCircle className="h-6 w-6 text-accent flex-shrink-0 mt-0.5" />
-                  <p className="text-foreground font-medium">{result}</p>
+                <div key={index} className="flex gap-4 p-5 rounded-xl bg-secondary/30 border border-secondary">
+                  <CheckCircle className="h-6 w-6 text-primary flex-shrink-0 mt-0.5" />
+                  <p className="text-foreground font-medium leading-snug">{result}</p>
                 </div>
               ))}
             </div>
@@ -231,24 +246,35 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
         </section>
 
         {/* Testimonial */}
-        <section className="py-16 bg-primary text-white">
+        <section className="py-16 sm:py-24 bg-primary text-white">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <div className="bg-white/10 backdrop-blur-sm p-8 rounded-lg border border-white/20">
-              <p className="text-xl mb-6 italic">"{study.testimonial}"</p>
-              <p className="font-semibold text-lg">{study.testimonialAuthor}</p>
+            <div className="relative">
+              <Quote className="absolute -top-6 -left-6 h-12 w-12 text-white/20" />
+              <blockquote className="relative z-10">
+                <p className="text-2xl sm:text-3xl font-medium leading-relaxed mb-8">
+                  "{study.testimonial}"
+                </p>
+                <footer className="flex items-center gap-4">
+                  <div className="h-12 w-1 bg-white/30 rounded-full"></div>
+                  <div>
+                    <cite className="not-italic font-bold text-lg block">{study.testimonialAuthor}</cite>
+                    <span className="text-white/80 text-sm">{study.company}</span>
+                  </div>
+                </footer>
+              </blockquote>
             </div>
           </div>
         </section>
 
         {/* CTA */}
-        <section className="py-16 bg-background">
+        <section className="py-16 sm:py-20 bg-background">
           <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
-            <h2 className="text-3xl font-bold text-foreground mb-4">Ready to achieve similar results?</h2>
-            <p className="text-lg text-muted-foreground mb-8">
-              Let's discuss how we can help your organization achieve its IT goals.
+            <h2 className="text-3xl font-bold text-foreground mb-4">Facing a similar challenge?</h2>
+            <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+              Every business is unique, but the path to digital success doesn't have to be a mystery. Let's talk about what's next for you.
             </p>
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white">
-              <Link href="/contact">Schedule Consultation</Link>
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white px-8 h-12 text-base">
+              <Link href="/contact">Let's Discuss Your Project</Link>
             </Button>
           </div>
         </section>

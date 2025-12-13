@@ -4,11 +4,13 @@ import Header from "@/components/header"
 import Footer from "@/components/footer"
 import ServiceCard from "@/components/service-card"
 import { Button } from "@/components/ui/button"
-import { CheckCircle, ArrowRight } from "lucide-react"
+import { CheckCircle, ArrowRight, CircleX } from "lucide-react"
 
 interface ServiceTemplateProps {
   title: string
   subtitle: string
+  problems?: string[]
+  solutions?: string[]
   overview: string
   features: string[]
   benefits: string[]
@@ -32,6 +34,8 @@ interface ServiceTemplateProps {
 export default function ServiceTemplate({
   title,
   subtitle,
+  problems,
+  solutions,
   overview,
   features,
   benefits,
@@ -58,13 +62,45 @@ export default function ServiceTemplate({
           </div>
         </section>
 
+        {/* Problems & Solutions Section */}
+        {problems && solutions && (
+          <section className="py-16 bg-white">
+            <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+              <div className="grid md:grid-cols-2 gap-12">
+                <div>
+                  <h2 className="text-2xl font-bold text-red-600 mb-6">Common Problems</h2>
+                  <div className="space-y-4">
+                    {problems.map((problem, index) => (
+                      <div key={index} className="flex gap-3 p-4 bg-red-50 rounded-lg border border-red-200">
+                        <CircleX className="h-6 w-6 text-red-500 flex-shrink-0 mt-0.5" />
+                        <p className="text-gray-700">{problem}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold text-green-600 mb-6">Our Solutions</h2>
+                  <div className="space-y-4">
+                    {solutions.map((solution, index) => (
+                      <div key={index} className="flex gap-3 p-4 bg-green-50 rounded-lg border border-green-200">
+                        <CheckCircle className="h-6 w-6 text-green-500 flex-shrink-0 mt-0.5" />
+                        <p className="text-gray-700">{solution}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* Overview Section */}
-        <section className="py-16 bg-white">
+        <section className="py-16 bg-background">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-foreground mb-6">Overview</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">{overview}</p>
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white">
-              <Link href="/contact">Request a Consultation</Link>
+              <Link href="/book-consultation">Request a Consultation</Link>
             </Button>
           </div>
         </section>
@@ -170,7 +206,7 @@ export default function ServiceTemplate({
             <h2 className="text-3xl font-bold mb-4">Ready to Get Started?</h2>
             <p className="text-lg opacity-90 mb-8">Let's discuss how {title} can benefit your organization.</p>
             <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
-              <Link href="/contact">Schedule Your Free Consultation</Link>
+              <Link href="/book-consultation">Schedule Your Free Consultation</Link>
             </Button>
           </div>
         </section>

@@ -6,6 +6,20 @@ export default function NetworkPage() {
     <ServiceTemplate
       title="Network & Connectivity"
       subtitle="Reliable and high-performance networking solutions for seamless connectivity"
+      problems={[
+        "Slow network speeds kill productivity and frustrate employees",
+        "Network downtime costs thousands in lost revenue per hour",
+        "Expensive MPLS connections drain your IT budget",
+        "Poor WiFi coverage creates dead zones in your office",
+        "Network security gaps expose you to cyber attacks"
+      ]}
+      solutions={[
+        "High-performance networks with 99.95% uptime guarantee",
+        "SD-WAN reduces bandwidth costs by 30-50%",
+        "WiFi 6 provides seamless coverage throughout your facility",
+        "Advanced security controls protect against network threats",
+        "24/7 monitoring prevents issues before they impact business"
+      ]}
       overview="Your network is the backbone of your business. We design and manage high-performance networks that deliver reliability, security, and scalability. From LAN/WAN optimization to SD-WAN implementation, we ensure your connectivity supports your business objectives."
       features={[
         "LAN/WAN Design & Optimization",
